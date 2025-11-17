@@ -1,0 +1,46 @@
+.chart-container {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.chart-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.topic-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topic-selector label {
+  font-weight: 600;
+}
+.topic-selector select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e3e6ea;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.topic-selector select:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.apexcharts-tooltip {
+  background: #1b1f27 !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 0 10px rgba(0, 227, 150, 0.3);
+}
+
+.apexcharts-xaxistooltip {
+  background: #00e396 !important;
+  color: #000 !important;
+}

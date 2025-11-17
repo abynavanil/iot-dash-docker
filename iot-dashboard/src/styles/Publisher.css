@@ -1,0 +1,79 @@
+/* Card */
+.publisher-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.publisher-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* Status text */
+.publisher-card .status {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Inputs layout */
+.publisher-card .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.publisher-card label {
+  font-weight: 600;
+  color: #333;
+}
+
+.publisher-card input[type="text"],
+.publisher-card input[type="number"] {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e3e6ea;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.publisher-card input[type="text"]:focus,
+.publisher-card input[type="number"]:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* Buttons */
+.connect-btn {
+  background: #6c5ce7;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.05s ease, background 0.2s ease;
+}
+
+.connect-btn:hover {
+  background: #5b4dd1;
+}
+
+.publish-btn {
+  background: #00b894;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.05s ease, background 0.2s ease;
+}
+
+.publish-btn:hover {
+  background: #00a381;
+}
+
+.connect-btn:active,
+.publish-btn:active {
+  transform: translateY(1px);
+}
